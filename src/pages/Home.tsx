@@ -12,6 +12,7 @@ import {
   Share2,
   Languages,
   FileText,
+  Users,
 } from "lucide-react";
 import { EditorPanel } from "@/components/EditorPanel";
 import { Poster, POSTER_HEIGHT, POSTER_WIDTH } from "@/components/Poster";
@@ -287,6 +288,14 @@ export default function Home() {
         </div>
 
         <div className="flex items-center gap-1.5">
+          <Link
+            to="/visits"
+            className="px-3 py-1.5 text-xs font-semibold text-white bg-[#0A66C2] hover:bg-[#004182] rounded-md transition flex items-center gap-1.5 mr-1"
+            title="Create a customer factory visit poster"
+          >
+            <Users size={13} />
+            Factory Visit
+          </Link>
           {/* Doc Extractor 入口 */}
           <Link
             to="/extractor"
